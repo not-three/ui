@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{At as e,H as t,_t as n,lt as r,rt as i}from"#entry";import{t as a}from"./Du4l-WQ2.js";var o=r({__name:`[id]`,setup(r){let o=t();return(t,r)=>(n(),i(a,{"cowork-room":String(e(o).params.id)},null,8,[`cowork-room`]))}});export{o as default};

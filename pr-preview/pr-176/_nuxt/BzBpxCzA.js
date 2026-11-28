@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{At as e,H as t,_t as n,lt as r,rt as i}from"#entry";import{t as a}from"./Du4l-WQ2.js";var o=r({__name:`[id]`,setup(r){let o=t().params.id;return(t,r)=>(n(),i(a,{"open-note":e(o)},null,8,[`open-note`]))}});export{o as default};
